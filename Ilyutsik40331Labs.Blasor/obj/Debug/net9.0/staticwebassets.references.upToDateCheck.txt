@@ -1,0 +1,10 @@
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\VisualStudioProjects\Ilyutsik40331Labs\Ilyutsik40331Labs.UI\obj\Debug\net9.0\staticwebassets.build.json

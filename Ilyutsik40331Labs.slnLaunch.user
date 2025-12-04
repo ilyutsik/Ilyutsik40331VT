@@ -1,0 +1,28 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "Ilyutsik40331Labs.UI\\Ilyutsik40331Labs.UI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Ilyutsik40331Labs.Api\\Ilyutsik40331Labs.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "Новый профиль (1)",
+    "Projects": [
+      {
+        "Path": "Ilyutsik40331Labs.Api\\Ilyutsik40331Labs.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Ilyutsik40331Labs.Blasor\\Ilyutsik40331Labs.Blasor.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
